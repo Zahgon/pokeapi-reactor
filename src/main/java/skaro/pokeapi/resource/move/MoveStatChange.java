@@ -5,20 +5,23 @@ import skaro.pokeapi.resource.stat.Stat;
 
 public class MoveStatChange {
 
-	private Integer change;
-	private NamedApiResource<Stat> stat;
-	
-	public Integer getChange() {
-		return change;
-	}
-	public void setChange(Integer change) {
-		this.change = change;
-	}
-	public NamedApiResource<Stat> getStat() {
-		return stat;
-	}
-	public void setStat(NamedApiResource<Stat> stat) {
-		this.stat = stat;
-	}
-	
+    private Integer change;
+
+    private NamedApiResource<Stat> stat;
+
+    public Integer getChange() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setChange(Integer change) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Stat> getStat() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setStat(NamedApiResource<Stat> stat) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

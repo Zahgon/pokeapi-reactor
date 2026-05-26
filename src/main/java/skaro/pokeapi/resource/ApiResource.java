@@ -2,13 +2,13 @@ package skaro.pokeapi.resource;
 
 public class ApiResource<T> {
 
-	private String url;
+    private String url;
 
-	public String getUrl() {
-		return url;
-	}
-	public void setUrl(String url) {
-		this.url = url;
-	}
-	
+    public String getUrl() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setUrl(String url) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

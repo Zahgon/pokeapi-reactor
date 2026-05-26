@@ -5,20 +5,23 @@ import skaro.pokeapi.resource.version.Version;
 
 public class EncounterVersionDetails {
 
-	private Integer rate;
-	private NamedApiResource<Version> version;
-	
-	public Integer getRate() {
-		return rate;
-	}
-	public void setRate(Integer rate) {
-		this.rate = rate;
-	}
-	public NamedApiResource<Version> getVersion() {
-		return version;
-	}
-	public void setVersion(NamedApiResource<Version> version) {
-		this.version = version;
-	}
-	
+    private Integer rate;
+
+    private NamedApiResource<Version> version;
+
+    public Integer getRate() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setRate(Integer rate) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Version> getVersion() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setVersion(NamedApiResource<Version> version) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

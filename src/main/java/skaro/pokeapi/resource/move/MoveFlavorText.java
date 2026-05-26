@@ -6,27 +6,33 @@ import skaro.pokeapi.resource.versiongroup.VersionGroup;
 
 public class MoveFlavorText {
 
-	private String flavorText;
-	private NamedApiResource<Language> language;
-	private NamedApiResource<VersionGroup> versionGroup;
-	
-	public String getFlavorText() {
-		return flavorText;
-	}
-	public void setFlavorText(String flavorText) {
-		this.flavorText = flavorText;
-	}
-	public NamedApiResource<Language> getLanguage() {
-		return language;
-	}
-	public void setLanguage(NamedApiResource<Language> language) {
-		this.language = language;
-	}
-	public NamedApiResource<VersionGroup> getVersionGroup() {
-		return versionGroup;
-	}
-	public void setVersionGroup(NamedApiResource<VersionGroup> versionGroup) {
-		this.versionGroup = versionGroup;
-	}
-	
+    private String flavorText;
+
+    private NamedApiResource<Language> language;
+
+    private NamedApiResource<VersionGroup> versionGroup;
+
+    public String getFlavorText() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFlavorText(String flavorText) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Language> getLanguage() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setLanguage(NamedApiResource<Language> language) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<VersionGroup> getVersionGroup() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setVersionGroup(NamedApiResource<VersionGroup> versionGroup) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

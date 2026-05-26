@@ -5,27 +5,33 @@ import skaro.pokeapi.resource.item.Item;
 
 public class EvolutionChain {
 
-	private Integer id;
-	private NamedApiResource<Item> item;
-	private ChainLink chain;
-	
-	public Integer getId() {
-		return id;
-	}
-	public void setId(Integer id) {
-		this.id = id;
-	}
-	public NamedApiResource<Item> getItem() {
-		return item;
-	}
-	public void setItem(NamedApiResource<Item> item) {
-		this.item = item;
-	}
-	public ChainLink getChain() {
-		return chain;
-	}
-	public void setChain(ChainLink chain) {
-		this.chain = chain;
-	}
-	
+    private Integer id;
+
+    private NamedApiResource<Item> item;
+
+    private ChainLink chain;
+
+    public Integer getId() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setId(Integer id) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Item> getItem() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setItem(NamedApiResource<Item> item) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public ChainLink getChain() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setChain(ChainLink chain) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

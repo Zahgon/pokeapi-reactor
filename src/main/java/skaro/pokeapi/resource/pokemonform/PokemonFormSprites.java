@@ -2,34 +2,43 @@ package skaro.pokeapi.resource.pokemonform;
 
 public class PokemonFormSprites {
 
-	private String frontDefault;
-	private String frontShiny;
-	private String backDefault;
-	private String backShiny;
-	
-	public String getFrontDefault() {
-		return frontDefault;
-	}
-	public void setFrontDefault(String frontDefault) {
-		this.frontDefault = frontDefault;
-	}
-	public String getFrontShiny() {
-		return frontShiny;
-	}
-	public void setFrontShiny(String frontShiny) {
-		this.frontShiny = frontShiny;
-	}
-	public String getBackDefault() {
-		return backDefault;
-	}
-	public void setBackDefault(String backDefault) {
-		this.backDefault = backDefault;
-	}
-	public String getBackShiny() {
-		return backShiny;
-	}
-	public void setBackShiny(String backShiny) {
-		this.backShiny = backShiny;
-	}
-	
+    private String frontDefault;
+
+    private String frontShiny;
+
+    private String backDefault;
+
+    private String backShiny;
+
+    public String getFrontDefault() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFrontDefault(String frontDefault) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getFrontShiny() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFrontShiny(String frontShiny) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getBackDefault() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setBackDefault(String backDefault) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getBackShiny() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setBackShiny(String backShiny) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

@@ -5,20 +5,23 @@ import skaro.pokeapi.resource.pokemonspecies.PokemonSpecies;
 
 public class PokemonSpeciesGender {
 
-	private Integer rate;
-	private NamedApiResource<PokemonSpecies> pokemonSpecies;
-	
-	public Integer getRate() {
-		return rate;
-	}
-	public void setRate(Integer rate) {
-		this.rate = rate;
-	}
-	public NamedApiResource<PokemonSpecies> getPokemonSpecies() {
-		return pokemonSpecies;
-	}
-	public void setPokemonSpecies(NamedApiResource<PokemonSpecies> pokemonSpecies) {
-		this.pokemonSpecies = pokemonSpecies;
-	}
-	
+    private Integer rate;
+
+    private NamedApiResource<PokemonSpecies> pokemonSpecies;
+
+    public Integer getRate() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setRate(Integer rate) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<PokemonSpecies> getPokemonSpecies() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setPokemonSpecies(NamedApiResource<PokemonSpecies> pokemonSpecies) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

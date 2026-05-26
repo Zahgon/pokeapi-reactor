@@ -1,29 +1,28 @@
 package skaro.pokeapi;
 
 import java.net.URI;
-
 import javax.validation.constraints.NotNull;
 
 public class PokeApiConfigurationProperties {
 
-	@NotNull
-	private URI baseUri;
-	private int maxBytesToBuffer = 565_000;
+    @NotNull
+    private URI baseUri;
 
-	public URI getBaseUri() {
-		return baseUri;
-	}
+    private int maxBytesToBuffer = 565_000;
 
-	public void setBaseUri(URI baseUri) {
-		this.baseUri = baseUri;
-	}
+    public URI getBaseUri() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public int getMaxBytesToBuffer() {
-		return maxBytesToBuffer;
-	}
+    public void setBaseUri(URI baseUri) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public void setMaxBytesToBuffer(int maxBytesToBuffer) {
-		this.maxBytesToBuffer = maxBytesToBuffer;
-	}
-	
+    public int getMaxBytesToBuffer() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setMaxBytesToBuffer(int maxBytesToBuffer) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

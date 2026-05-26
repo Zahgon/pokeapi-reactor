@@ -5,20 +5,23 @@ import skaro.pokeapi.resource.pokemon.Pokemon;
 
 public class PokemonSpeciesVariety {
 
-	private Boolean isDefault;
-	private NamedApiResource<Pokemon> pokemon;
-	
-	public Boolean getIsDefault() {
-		return isDefault;
-	}
-	public void setIsDefault(Boolean isDefault) {
-		this.isDefault = isDefault;
-	}
-	public NamedApiResource<Pokemon> getPokemon() {
-		return pokemon;
-	}
-	public void setPokemon(NamedApiResource<Pokemon> pokemon) {
-		this.pokemon = pokemon;
-	}
-	
+    private Boolean isDefault;
+
+    private NamedApiResource<Pokemon> pokemon;
+
+    public Boolean getIsDefault() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setIsDefault(Boolean isDefault) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Pokemon> getPokemon() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setPokemon(NamedApiResource<Pokemon> pokemon) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

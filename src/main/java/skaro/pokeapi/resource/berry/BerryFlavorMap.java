@@ -5,20 +5,23 @@ import skaro.pokeapi.resource.berryflavor.BerryFlavor;
 
 public class BerryFlavorMap {
 
-	private Integer potency;
-	private NamedApiResource<BerryFlavor> flavor;
-	
-	public Integer getPotency() {
-		return potency;
-	}
-	public void setPotency(Integer potency) {
-		this.potency = potency;
-	}
-	public NamedApiResource<BerryFlavor> getFlavor() {
-		return flavor;
-	}
-	public void setFlavor(NamedApiResource<BerryFlavor> flavor) {
-		this.flavor = flavor;
-	}
-	
+    private Integer potency;
+
+    private NamedApiResource<BerryFlavor> flavor;
+
+    public Integer getPotency() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setPotency(Integer potency) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<BerryFlavor> getFlavor() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFlavor(NamedApiResource<BerryFlavor> flavor) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

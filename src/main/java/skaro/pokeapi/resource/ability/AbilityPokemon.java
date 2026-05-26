@@ -5,27 +5,33 @@ import skaro.pokeapi.resource.pokemon.Pokemon;
 
 public class AbilityPokemon {
 
-	private Boolean isHidden;
-	private Integer slot;
-	private NamedApiResource<Pokemon> pokemon;
-	
-	public Boolean getIsHidden() {
-		return isHidden;
-	}
-	public void setIsHidden(Boolean isHidden) {
-		this.isHidden = isHidden;
-	}
-	public Integer getSlot() {
-		return slot;
-	}
-	public void setSlot(Integer slot) {
-		this.slot = slot;
-	}
-	public NamedApiResource<Pokemon> getPokemon() {
-		return pokemon;
-	}
-	public void setPokemon(NamedApiResource<Pokemon> pokemon) {
-		this.pokemon = pokemon;
-	}
-	
+    private Boolean isHidden;
+
+    private Integer slot;
+
+    private NamedApiResource<Pokemon> pokemon;
+
+    public Boolean getIsHidden() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setIsHidden(Boolean isHidden) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public Integer getSlot() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setSlot(Integer slot) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Pokemon> getPokemon() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setPokemon(NamedApiResource<Pokemon> pokemon) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

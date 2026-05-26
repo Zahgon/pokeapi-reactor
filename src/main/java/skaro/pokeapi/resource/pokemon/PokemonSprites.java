@@ -2,62 +2,83 @@ package skaro.pokeapi.resource.pokemon;
 
 public class PokemonSprites {
 
-	private String frontDefault;
-	private String frontShiny;
-	private String frontFemale;
-	private String frontShinyFemale;
-	private String backDefault;
-	private String backShiny;
-	private String backFemale;
-	private String backShinyFemale;
-	
-	public String getFrontDefault() {
-		return frontDefault;
-	}
-	public void setFrontDefault(String frontDefault) {
-		this.frontDefault = frontDefault;
-	}
-	public String getFrontShiny() {
-		return frontShiny;
-	}
-	public void setFrontShiny(String frontShiny) {
-		this.frontShiny = frontShiny;
-	}
-	public String getFrontFemale() {
-		return frontFemale;
-	}
-	public void setFrontFemale(String frontFemale) {
-		this.frontFemale = frontFemale;
-	}
-	public String getFrontShinyFemale() {
-		return frontShinyFemale;
-	}
-	public void setFrontShinyFemale(String frontShinyFemale) {
-		this.frontShinyFemale = frontShinyFemale;
-	}
-	public String getBackDefault() {
-		return backDefault;
-	}
-	public void setBackDefault(String backDefault) {
-		this.backDefault = backDefault;
-	}
-	public String getBackShiny() {
-		return backShiny;
-	}
-	public void setBackShiny(String backShiny) {
-		this.backShiny = backShiny;
-	}
-	public String getBackFemale() {
-		return backFemale;
-	}
-	public void setBackFemale(String backFemale) {
-		this.backFemale = backFemale;
-	}
-	public String getBackShinyFemale() {
-		return backShinyFemale;
-	}
-	public void setBackShinyFemale(String backShinyFemale) {
-		this.backShinyFemale = backShinyFemale;
-	}
+    private String frontDefault;
 
+    private String frontShiny;
+
+    private String frontFemale;
+
+    private String frontShinyFemale;
+
+    private String backDefault;
+
+    private String backShiny;
+
+    private String backFemale;
+
+    private String backShinyFemale;
+
+    public String getFrontDefault() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFrontDefault(String frontDefault) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getFrontShiny() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFrontShiny(String frontShiny) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getFrontFemale() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFrontFemale(String frontFemale) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getFrontShinyFemale() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setFrontShinyFemale(String frontShinyFemale) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getBackDefault() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setBackDefault(String backDefault) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getBackShiny() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setBackShiny(String backShiny) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getBackFemale() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setBackFemale(String backFemale) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public String getBackShinyFemale() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setBackShinyFemale(String backShinyFemale) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

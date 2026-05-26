@@ -6,27 +6,33 @@ import skaro.pokeapi.resource.versiongroup.VersionGroup;
 
 public class PokemonMoveVersion {
 
-	private NamedApiResource<MoveLearnMethod> moveLearnMethod;
-	private NamedApiResource<VersionGroup> versionGroup;
-	private Integer levelLearnedAt;
-	
-	public NamedApiResource<MoveLearnMethod> getMoveLearnMethod() {
-		return moveLearnMethod;
-	}
-	public void setMoveLearnMethod(NamedApiResource<MoveLearnMethod> moveLearnMethod) {
-		this.moveLearnMethod = moveLearnMethod;
-	}
-	public NamedApiResource<VersionGroup> getVersionGroup() {
-		return versionGroup;
-	}
-	public void setVersionGroup(NamedApiResource<VersionGroup> versionGroup) {
-		this.versionGroup = versionGroup;
-	}
-	public Integer getLevelLearnedAt() {
-		return levelLearnedAt;
-	}
-	public void setLevelLearnedAt(Integer levelLearnedAt) {
-		this.levelLearnedAt = levelLearnedAt;
-	}
-	
+    private NamedApiResource<MoveLearnMethod> moveLearnMethod;
+
+    private NamedApiResource<VersionGroup> versionGroup;
+
+    private Integer levelLearnedAt;
+
+    public NamedApiResource<MoveLearnMethod> getMoveLearnMethod() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setMoveLearnMethod(NamedApiResource<MoveLearnMethod> moveLearnMethod) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<VersionGroup> getVersionGroup() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setVersionGroup(NamedApiResource<VersionGroup> versionGroup) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public Integer getLevelLearnedAt() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setLevelLearnedAt(Integer levelLearnedAt) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

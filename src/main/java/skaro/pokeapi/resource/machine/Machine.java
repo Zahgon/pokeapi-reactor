@@ -7,34 +7,43 @@ import skaro.pokeapi.resource.versiongroup.VersionGroup;
 
 public class Machine {
 
-	private Integer id;
-	private NamedApiResource<Item> item;
-	private NamedApiResource<Move> move;
-	private NamedApiResource<VersionGroup> versionGroup;
-	
-	public Integer getId() {
-		return id;
-	}
-	public void setId(Integer id) {
-		this.id = id;
-	}
-	public NamedApiResource<Item> getItem() {
-		return item;
-	}
-	public void setItem(NamedApiResource<Item> item) {
-		this.item = item;
-	}
-	public NamedApiResource<Move> getMove() {
-		return move;
-	}
-	public void setMove(NamedApiResource<Move> move) {
-		this.move = move;
-	}
-	public NamedApiResource<VersionGroup> getVersionGroup() {
-		return versionGroup;
-	}
-	public void setVersionGroup(NamedApiResource<VersionGroup> versionGroup) {
-		this.versionGroup = versionGroup;
-	}
-	
+    private Integer id;
+
+    private NamedApiResource<Item> item;
+
+    private NamedApiResource<Move> move;
+
+    private NamedApiResource<VersionGroup> versionGroup;
+
+    public Integer getId() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setId(Integer id) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Item> getItem() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setItem(NamedApiResource<Item> item) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<Move> getMove() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setMove(NamedApiResource<Move> move) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public NamedApiResource<VersionGroup> getVersionGroup() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public void setVersionGroup(NamedApiResource<VersionGroup> versionGroup) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }
